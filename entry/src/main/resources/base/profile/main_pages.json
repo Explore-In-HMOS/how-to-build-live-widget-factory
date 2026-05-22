@@ -1,0 +1,8 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/Extension",
+    "pages/CityPicker",
+    "widget/pages/LiveWeatherPage"
+  ]
+}

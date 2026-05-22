@@ -1,0 +1,41 @@
+{
+  "forms": [
+    {
+      "name": "WeatherWidget",
+      "displayName": "$string:widget_display_name",
+      "description": "$string:widget_desc",
+      "src": "./ets/widget/pages/WeatherCard.ets",
+      "uiSyntax": "arkts",
+      "window": {
+        "designWidth": 720,
+        "autoDesignWidth": true
+      },
+      "isDefault": true,
+      "isDynamic": true,
+      "updateEnabled": true,
+      "updateDuration": 1,
+      "scheduledUpdateTime": "10:30",
+      "defaultDimension": "2*3",
+      "supportDimensions": [
+        "2*2",
+        "2*3",
+        "2*4",
+        "1*1",
+        "1*2",
+        "3*3",
+        "4*4",
+        "6*4"
+      ],
+      "supportShapes": [
+        "circle",
+        "rect"
+      ],
+      "previewImages": [
+        "$media:widget_preview"
+      ],
+      "formConfigAbility": "ability://EntryFormEditAbility",
+      "renderingMode": "fullColor",
+      "metadata": []
+    }
+  ]
+}

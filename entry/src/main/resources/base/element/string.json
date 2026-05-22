@@ -1,0 +1,132 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Live Widget Factory"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Live Widget Factory main ability"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "WeatherWidget"
+    },
+    {
+      "name": "EntryFormAbility_desc",
+      "value": "Widget lifecycle manager"
+    },
+    {
+      "name": "EntryFormAbility_label",
+      "value": "WeatherWidget"
+    },
+    {
+      "name": "EntryFormEditAbility_desc",
+      "value": "Widget edit session handler"
+    },
+    {
+      "name": "EntryFormEditAbility_label",
+      "value": "EditWidget"
+    },
+    {
+      "name": "LiveFormExtAbility_desc",
+      "value": "Live widget interactive layer"
+    },
+    {
+      "name": "LiveFormExtAbility_label",
+      "value": "LiveWidget"
+    },
+    {
+      "name": "FormEditSecPageAbility_desc",
+      "value": "Widget edit second page"
+    },
+    {
+      "name": "FormEditSecPageAbility_label",
+      "value": "EditCity"
+    },
+    {
+      "name": "widget_display_name",
+      "value": "Weather Widget"
+    },
+    {
+      "name": "widget_desc",
+      "value": "Live weather widget for your watch face"
+    },
+    {
+      "name": "open_form_manager_button",
+      "value": "Add Widget to Watch Face"
+    },
+    {
+      "name": "city_istanbul",
+      "value": "Istanbul"
+    },
+    {
+      "name": "city_london",
+      "value": "London"
+    },
+    {
+      "name": "city_tokyo",
+      "value": "Tokyo"
+    },
+    {
+      "name": "city_newyork",
+      "value": "New York"
+    },
+    {
+      "name": "app_title",
+      "value": "Live Widget Factory"
+    },
+    {
+      "name": "active_widgets_label",
+      "value": "Active widgets: "
+    },
+    {
+      "name": "select_city_label",
+      "value": "Select City"
+    },
+    {
+      "name": "btn_sync_widgets",
+      "value": "Sync to All Widgets"
+    },
+    {
+      "name": "btn_refresh_count",
+      "value": "Refresh Widget Count"
+    },
+    {
+      "name": "btn_change_city",
+      "value": "Change City"
+    },
+    {
+      "name": "edit_page_title",
+      "value": "Weather Widget Settings"
+    },
+    {
+      "name": "edit_page_desc",
+      "value": "Customize your weather widget by selecting a city to display on your watch face."
+    },
+    {
+      "name": "edit_current_city_prefix",
+      "value": "Current: "
+    },
+    {
+      "name": "live_widget_open_app",
+      "value": "Open App →"
+    },
+    {
+      "name": "no_widgets_found",
+      "value": "No widgets found"
+    },
+    {
+      "name": "updated_prefix",
+      "value": "Updated to "
+    },
+    {
+      "name": "widget_updated_toast",
+      "value": "Widget updated: "
+    },
+    {
+      "name": "select_city_header",
+      "value": "Select City"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "item_title_font",
+      "value": "#E6000000"
+    },
+    {
+      "name": "app_bg",
+      "value": "#060E1A"
+    },
+    {
+      "name": "card_bg",
+      "value": "#0F2236"
+    },
+    {
+      "name": "card_bg_dark",
+      "value": "#0A1929"
+    },
+    {
+      "name": "city_selected_bg",
+      "value": "#1E3A8A"
+    },
+    {
+      "name": "btn_primary",
+      "value": "#1565C0"
+    },
+    {
+      "name": "btn_secondary",
+      "value": "#0D47A1"
+    },
+    {
+      "name": "divider",
+      "value": "#1E3A5F"
+    },
+    {
+      "name": "text_primary",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#8899BB"
+    },
+    {
+      "name": "text_muted",
+      "value": "#AABBCC"
+    },
+    {
+      "name": "text_accent",
+      "value": "#4FC3F7"
+    },
+    {
+      "name": "text_link",
+      "value": "#7BA8E8"
+    },
+    {
+      "name": "text_humidity",
+      "value": "#AABBDD"
+    },
+    {
+      "name": "text_condition",
+      "value": "#CCDDFF"
+    },
+    {
+      "name": "text_time",
+      "value": "#8899BB"
+    },
+    {
+      "name": "widget_gradient_start",
+      "value": "#1A237E"
+    },
+    {
+      "name": "widget_gradient_mid",
+      "value": "#283593"
+    },
+    {
+      "name": "widget_gradient_end",
+      "value": "#1565C0"
+    },
+    {
+      "name": "live_widget_gradient_start",
+      "value": "#1A237E"
+    },
+    {
+      "name": "live_widget_gradient_end",
+      "value": "#1565C0"
+    },
+    {
+      "name": "live_btn_normal",
+      "value": "#1E3A6E"
+    },
+    {
+      "name": "live_btn_pressed",
+      "value": "#3D5AFE"
+    },
+    {
+      "name": "edit_page_bg",
+      "value": "#0D1B2A"
+    },
+    {
+      "name": "edit_divider",
+      "value": "#334466"
+    },
+    {
+      "name": "edit_text_muted",
+      "value": "#99AABB"
+    },
+    {
+      "name": "edit_text_dim",
+      "value": "#667788"
+    }
+  ]
+}
